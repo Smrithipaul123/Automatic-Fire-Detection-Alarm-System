@@ -14,10 +14,9 @@ Cornerstone project for **Integrated Circuit Applications (ICA)** in Electronics
 2. **Threshold Comparison:** LM741P compares the LM35 voltage against the reference voltage set by `R6`.
 3. **Alarm Generation:** When temperature exceeds the threshold or a flame is detected, the NE555 astable circuit is enabled to drive the LED and buzzer.
 
-## Repository Structure
-- `docs/` — Project report (`ICA-Final-Report.pdf`) and review presentation (`Batch-15-Presentation.pptx`)
-- `hardware/` — Circuit schematic, functional verification diagram, PCB layout, and assembled PCB photos
-- `components/` — Bill of materials and circuit notes
+## Repository Files
+- `ICA Final report_merged.pdf` — Complete project report with circuit design, methodology, and PCB layout
+- `ICA ppt.pptx` — Final review presentation slides
 
 [ICA ppt.pptx](https://github.com/user-attachments/files/35689399/ICA.ppt.pptx)
 
