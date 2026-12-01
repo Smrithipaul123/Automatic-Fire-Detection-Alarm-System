@@ -19,7 +19,7 @@ Cornerstone project for **Integrated Circuit Applications (ICA)** in Electronics
 - `hardware/` — Circuit schematic, functional verification diagram, PCB layout, and assembled PCB photos
 - `components/` — Bill of materials and circuit notes
 
--[ICA ppt.pptx](https://github.com/user-attachments/files/35689399/ICA.ppt.pptx)
+[ICA ppt.pptx](https://github.com/user-attachments/files/35689399/ICA.ppt.pptx)
 
 [ICA Final report_merged.pdf](https://github.com/user-attachments/files/35689336/ICA.Final.report_merged.pdf)
 
