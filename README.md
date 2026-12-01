@@ -22,3 +22,4 @@ Cornerstone project for **Integrated Circuit Applications (ICA)** in Electronics
 <img width="936" height="447" alt="Screenshot 2026-12-01 202449" src="https://github.com/user-attachments/assets/05acbb90-7c04-4777-a8ca-8addd7f671e5" />
 <img width="937" height="470" alt="Screenshot 2026-12-01 202428" src="https://github.com/user-attachments/assets/1411f8dd-4322-496f-bf11-dcc792ff07e1" />
 <img width="927" height="470" alt="Screenshot 2026-12-01 202407" src="https://github.com/user-attachments/assets/123cb045-618a-4c40-b9ee-cb59b609d0ab" />
+
